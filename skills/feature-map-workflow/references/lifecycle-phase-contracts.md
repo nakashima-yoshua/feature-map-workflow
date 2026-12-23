@@ -18,7 +18,7 @@ For every phase, distinguish:
 
 **Input:** user request, current conversation, Feature Map, source, tests, configuration, logs.
 
-**Activity:** resolve what can be established locally before asking a question.
+**Activity:** resolve what can be established locally. Use the [Context Gate](context-gate.md#decision-order) to identify and check material decisions before asking a question.
 
 **Durable Feature Map delta:** only unresolved durable knowledge under `open`.
 
@@ -35,6 +35,21 @@ For every phase, distinguish:
 **Input:** request, business context, current behavior, constraints.
 
 **Activity:** identify purpose, done condition, included/excluded scope, business rules, invariants, and material use cases. Define the desired *post-task outcome* and observable acceptance, including relevant maintenance and continuation needs; do not require file paths or a fixed repository layout yet. For an investigated legacy feature, record reusable business understanding even if no migration follows. Distinguish observed current behavior from business-confirmed desired behavior; unresolved intent is not silently promoted into a requirement.
+
+When a clarification or revision arrives, check who had authority to decide,
+what they decided, when it takes effect and which cases it covers. Compare
+the revision with the last agreed requirements and any intervening draft.
+Keep draft assumptions separate from accepted behavior.
+
+- Check conditions, exceptions, negations, limits and acceptance examples even
+  when IDs are unchanged. Preserve unaffected requirements and link each removal
+  or replacement to the decision that authorizes it.
+- Keep unanswered or conflicting parts open. Recheck the affected design,
+  tests and evidence. Continue work that does not depend on the decision.
+
+For example, suppose orders require a positive quantity. If the only change is
+to allow a new product, an order for zero units of that product must still be
+rejected.
 
 **Durable Feature Map delta:** `goal`, `useCase`, `knowledge/rule`, `knowledge/invariant`, `knowledge/constraint`, unresolved `open` items.
 
