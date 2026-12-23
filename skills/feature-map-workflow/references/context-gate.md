@@ -70,7 +70,11 @@ Do not ask the user to repeat information already available in the conversation,
 
 A transient prompt ambiguity does not automatically belong in XML.
 
-Add an `open/item` only when the unresolved question is durable feature knowledge that affects later understanding, implementation, or acceptance. Use `type` to classify it.
+Add an `open/item` only when the unresolved question is durable feature knowledge
+that affects later understanding, implementation, or acceptance. For the optional
+XML `type`, use the [Feature Map values](feature-map-contract.md#openitem).
+The three categories with underscores above appear in XML as
+`business-rule`, `expected-behavior` and `external-dependency`.
 
 For a revised business requirement, follow [Requirements](lifecycle-phase-contracts.md#2-requirements)
 before updating the map. Remove a fully resolved item or move the confirmed
