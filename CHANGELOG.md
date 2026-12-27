@@ -4,6 +4,8 @@ All notable user-visible changes are documented here.
 
 ## Unreleased
 
+- Trace business examples before selecting clarification questions and check revised requirements for lost conditions, acceptance examples and unanswered decisions.
+
 - Define FMW's feature-knowledge ownership, non-goals, Explore/Build/Improve relationship and criteria for extracting existing optional execution components; link bilingual READMEs and Skill entry point. Documentation only; no runtime or schema changes.
 
 - Clarify bilingual README audit/evidence navigation, the contributor XSD path and conditional Mermaid check, and Human Work Plan v2 headings; documentation only.
